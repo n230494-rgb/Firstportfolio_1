@@ -1,0 +1,163 @@
+/* BASIC STYLING */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eaf0f8;
+    color: #10233e;
+}
+
+/* NAVBAR */
+header {
+    background-color: #10233e;
+    color: white;
+    padding: 15px 25px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #00d9ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: #00d9ff;
+}
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    min-height: 500px;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 200px;
+    background-color: #183b60;
+    padding: 20px;
+    color: white;
+}
+
+.sidebar h3 {
+    color: #00d9ff;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 5px;
+}
+
+.sidebar a:hover {
+    color: #00d9ff;
+}
+
+/* MAIN BODY */
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+/* HERO SECTION */
+.hero {
+    background-color: white;
+    padding: 50px 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.hero h1 {
+    color: #10233e;
+}
+
+.hero h2 {
+    color: #007caa;
+}
+
+.hero p {
+    line-height: 1.7;
+}
+
+/* BUTTON */
+button {
+    background-color: #007caa;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #10233e;
+}
+
+/* THREE CARDS */
+.cards {
+    display: flex;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.card {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+.card h2 {
+    color: #007caa;
+}
+
+/* CONTACT */
+.contact {
+    background-color: white;
+    margin-top: 25px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #10233e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 650px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: auto;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
